@@ -1,0 +1,703 @@
+/* ini untuk reset css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    height: 10000px;
+}
+
+/* ini untuk navbar */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+}
+
+.navbar .Address {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.navbar .Phone {
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-right: 300px;
+}
+
+.navbar .Address i{
+    color: orange;
+    margin-right: 20px;
+}
+
+.navbar .Phone i{
+    color: orange;
+    margin-right: 20px;
+}
+
+.navbar .Sosmed i{
+    color: white;
+    padding: 0px 15px;
+    
+}
+
+/* ini untuk navbar1 */
+
+.navbar1 {
+   display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background-image: url(image/slide-3.png);
+   width: 100%;
+   height: 700px;
+   flex-wrap: wrap;
+}
+
+.navbar1 .navicon{
+    color: orange;
+    margin-top: -15px;
+}
+
+.navbar1 .navicon span{
+    color: white;
+}
+
+
+.navbar1 .navicon h1 i{
+    margin-right: 10px;
+}
+
+.navbar1 .navigation ul li{
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    color: white;
+    width: 30px;
+}
+
+.navbar1 .navigation span{
+    color: orange;
+}
+
+.navbar1 .search{
+    color: white;
+    width: 30px;
+    
+}
+
+.navbar1 .banner {
+    text-align: center;
+}
+
+.navbar1 .banner h1{
+    font-size: 100px;
+    color: white;
+    margin-top: 300px;
+}
+
+.navbar1 .banner h3{
+    color: white;
+    font-size: 30px;
+    margin-top: 40px;
+}
+
+.navbar1 .banner button{
+    padding: 20px;
+    background-color: orange;
+    margin-top: 30px;
+    border-radius: 30px;
+    color: white;
+    border: none;
+}
+
+.burgermenu{
+    display: none;
+   
+}
+
+/* ini untuk our service */
+
+.ourservice .serviceteks{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: orange;
+}
+
+.ourservice .serviceteks2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 30px;
+}
+
+
+.servicecard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 100px;
+    row-gap: 50px;    
+}
+
+.servicecard .card{
+    padding: 50px 20px;
+    width: 370px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: 30px;
+    border-radius: 40px;
+}
+
+.servicecard .logo i{
+    display: flex;
+    font-size: 50px;
+    justify-content: center;
+    text-align: center;
+    background-color: orange;
+    width: 100px;
+    padding: 25px 0;
+    border-radius: 50px;
+    color: white;
+}
+
+.servicecard .conten{
+    margin-left: 120px;
+    margin-top: -90px;
+}
+
+.servicecard p{
+    margin-top: 20px;
+}
+
+/* ini untuk our history */
+
+
+.history{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+
+.history .historyteks span{
+    color: orange;
+    
+}
+
+.history .historyteks h1{
+    margin-top: 20px;
+}
+
+.history .historyteks h3{
+    margin-top: 50px;
+    width: 500px;
+}
+
+.history .historyteks p{
+    margin-top: 30px;
+    text-align: left;
+    width: 600px;
+}
+
+.history .historyteks button{
+    margin-top: 30px;
+    padding: 20px 30px;
+    color: white;
+    background-color: orange;
+    border: none;
+}
+
+/* ini untuk history image */
+
+.historyimages{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+.historyimages .hotel1 img{
+    width: 350px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ini untuk recent news */
+
+.news .teks{
+    text-align: center;
+    margin-top: 100px;
+    
+}
+
+.news .teks span{
+    color: orange;
+}
+
+.news .teks h1{
+    margin-top: 30px;
+}
+
+
+.news .cardnews{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.cardnews .card1 img{
+    width: 400px;
+    height: 300px;
+}
+
+.cardnews .card2 img{
+    width: 400px;
+    height: 300px;
+}
+
+.cardnews .card3 img{
+    width: 400px;
+    height: 300px;
+}
+
+.cardnews .cardteks{
+    text-align: left;
+}
+
+.cardnews .card1{
+    padding: 50px;
+}
+
+.cardnews .card1 h3{
+    margin-top: 20px;
+}
+
+.cardnews .card1 p{
+  margin-top: 20px;  
+}
+
+.cardnews .card1 span{
+    color: orange;
+    margin-top: 20px;
+}
+
+.cardnews .card1 h4{
+    margin-top: 20px;
+}
+
+.cardnews .card2{
+    padding: 50px;
+}
+
+.cardnews .card2 h3{
+    margin-top: 20px;
+}
+
+.cardnews .card2 p{
+  margin-top: 20px;  
+}
+
+.cardnews .card2 span{
+    color: orange;
+    margin-top: 20px;
+}
+
+.cardnews .card2 h4{
+    margin-top: 20px;
+}
+
+.cardnews .card3{
+    padding: 50px;
+}
+
+.cardnews .card3 h3{
+    margin-top: 20px;
+}
+
+.cardnews .card3 p{
+  margin-top: 20px;  
+}
+
+.cardnews .card3 span{
+    color: orange;
+    margin-top: 20px;
+}
+
+.cardnews .card3 h4{
+    margin-top: 20px;
+}
+
+.news .button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+
+.news .button button{
+    color: white;
+    background-color: orange;
+    border: none;
+    padding: 20px 20px;
+}
+
+/* ini untuk footer */
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(113, 106, 106);
+    margin-top: 50px;
+    padding: 100px 0;
+}
+
+
+.footer .card1 h1{
+    margin: 0 100px;
+    color: white;
+}
+
+
+.footer .card1 i{
+    color: orange;
+    margin-right: 20px;
+}
+
+.footer .card1 p{
+    text-align: left;
+    width: 300px;
+    margin: 20px 100px;
+}
+
+.footer .card2{
+   width: 300px; 
+}
+
+.footer .card2 h1{
+    color: white;
+}
+
+.footer .card2 p{
+    color: orange;
+    margin-top: 20px;
+}
+
+
+.footer .card3{
+   width: 300px; 
+}
+
+
+.footer .card3 h1{
+    color: white;
+}
+
+.footer .card3 h3{
+    color: white;
+    margin-top: 20px;
+}
+
+.footer .card4 h1{
+    color: white;
+}
+
+.footer .card4 p{
+    margin-top: 20px;
+}
+
+.footer .card4{
+    width: 300px;
+    padding: 0 10px;
+}
+
+.footer span{
+    color: orange;
+}
+
+.footernav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: black;
+    padding: 30px;
+}
+
+
+.footernav .navbutton i{
+    margin-right: 20px;
+}
+
+.footernav span{
+    color: orange;
+}
+
+.navbar1 a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/* burger menu */
+
+
+.burgermenu .bars{
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    margin-bottom: 3px;
+}
+
+.burgermenu, .sidebar{
+    display: none;
+}
+
+
+/* sidebar */
+
+.sidebar{
+    background-color: gray;
+    position: absolute;
+    top: 0;
+    left: -200px;
+    width: 50%;
+    height: 150% !important;
+    padding: 30px 80px;
+    transition: .5s;
+}
+
+.sidebar ul li{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar a{
+    color: white;
+}
+
+.sidebar.active{
+    left: 0;
+    transition: .5s;
+}
+
+
+
+
+@media( max-width:480px){
+    /* ini untuk navbar */
+    
+    .navigation{
+        display: none;
+    }
+
+    .navbar1 .burgermenu{
+    display: block;
+    margin-right: 10px;
+    
+   }
+
+    .navbar{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .burgermenu, .sidebar{
+        display: block;
+        margin: 0px -50px;
+    }
+
+    .navbar .Address{
+        display: flex;
+    }
+
+    .navbar .Phone{
+       display: flex;
+       margin-right: 0px;
+       margin-top: 10px;
+    }
+
+    .navbar .Sosmed {
+       display: flex;
+       margin-top: 20px;
+    }
+
+    /* ini untuk navbar1 */
+
+    .navbar1{
+        display: flex;
+    }
+
+    .navbar1 .navicon{
+        display: flex;
+        margin-right: 70px;
+    }
+
+    .navbar1 .search{
+        display: flex;
+       margin-left: 300px;
+       margin-top: 10px;
+    }
+
+    .navbar1{
+        background-image: url(image/slide-3.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .navbar1 .banner{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .navbar1 .banner h1{
+        font-size: 40px;
+    }
+
+    .navbar1 .banner h3{
+        font-size: 20px;
+    }
+
+    /* ini untuk servicecard */
+
+    .ourservice{
+        margin-top: 100px;
+        justify-content: center;
+    }
+
+    .servicecard{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 100px;
+    }
+
+    .servicecard .logo{
+       display: flex;
+       justify-content: center;
+       margin-right: 50px; 
+    }
+
+    .servicecard .conten{
+        margin: 10px 50px;
+        margin-top: 20px;
+        
+    }
+
+
+    /* ini untuk history */
+
+    .history{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+    .history .historyteks{
+        width: 100%;
+        margin: 20px 50px;
+        justify-content: center;
+        margin-top: 300px;
+    }
+
+    .history .historyteks h3{
+        width: 300px;
+    }
+
+    .history .historyteks p{
+        width: 300px;
+    }
+
+    .history .image img{
+        width: 350px;
+        margin-top: 10px;
+    }
+
+/* ini untuk recent news */
+
+ .news .cardnews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+
+ .cardnews .card1{
+    width: 300px;
+    justify-content: center;
+    margin-right: 170px;
+ }
+
+ .cardnews .cardteks{
+    width: 300px;
+ }
+
+ .cardnews .image img{
+    width: 380px;
+ }
+
+ .cardnews .card2{
+    width: 300px;
+    justify-content: center;
+    margin-right: 170px;
+ }
+
+ .cardnews .card3{
+    width: 300px;
+    justify-content: center;
+    margin-right: 170px;
+ }
+
+ /* ini untuk footer */
+
+ .footer{
+    display: flex;
+    justify-content: center;
+ }
+
+.footer .card1{
+    margin-right: 2px;
+}
+
+.footer .card2{
+    margin-top: 10px;
+}
+.footer .card3{
+    margin-top: 10px;
+}
+.footer .card4{
+    margin-top: 10px;
+    margin-right: 20px;
+}
+
+
+.footernav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footernav .navbutton{
+    margin-top: 10px;
+}
+
+}
